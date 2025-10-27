@@ -1,0 +1,38 @@
+class alu_test extends uvm_test;
+  `uvm_component_utils(alu_test)
+  function new(name string = "alu_test", uvm_component parent):
+    super.new(name, parent);
+    `uvm_info("TEST_CLASS", "inside constructor", UVM_HIGH)
+  endfunction : new
+
+function void build_phase(uvm_phase phase);
+  super.build_phase(phase);
+  `uvm_info("TEST_CLASS", "build_phase", UVM_HIGH)
+endfunction : build_phase
+
+function void connect_phase(uvm_phase phase);
+  super.connect_phase(phase);
+  `uvm_info("TEST_CLASS", "connect_phase", UVM_HIGH)
+endfunction : connect_phase
+
+
+task run_phase (uvm_phase phase):
+  super.run_phase(phase);
+
+  // LOGIC
+
+endtask : run_phase
+
+
+endclass : alu_test
+
+
+vghig amiding certains trucs bessah ugadagh attetsedh avant que je puisse le faire : des fois je me sens amakken Im yelling at u nagh am akken I made you feel like you were being scolded
+ for somthing nagh des des sentiments qui ressemble a Ca mais je veux que tu saches si je le fait c'est parceque tu es tres importante pour moi et que ce que je ressens envers toi 
+est réel et tellemnt fort que je ferai tout pour le protéger de tout .t'es une personne tres sensible et c'est précieux ce que t'as 
+et no matter how small thing that can u feel I do care about it et je sais que d'une manière naturelle tu va me juger en se basant sur ce que tu 
+ressentira a l'instant t et je veut que a cet instant t keep in mind am doing what am doing or say what I say just because I truly like you and always want 
+the best for you.
+
+
+
